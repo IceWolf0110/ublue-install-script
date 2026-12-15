@@ -23,6 +23,12 @@ UTILS=(
     fastfetch
     power-profiles-daemon
 
+    pipewire-pulse
+    pipewire-jack-audio-connection-kit
+
+    network-manager-applet
+    NetworkManager-wifi
+
     fcitx5
     fcitx5-unikey
     fcitx5-configtool
@@ -39,9 +45,13 @@ DESKTOP=(
     gnome-shell
     gnome-tweaks
     file-roller
+    firefox
+    unzip
+    tar
     unrar
     p7zip
     nautilus
+    flatpak
     gnome-software
     gnome-control-center
     gnome-system-monitor
