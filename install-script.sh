@@ -81,7 +81,7 @@ admin() {
 
 rebase_unsigned() {
     echo "Rebasing to unsigned image..."
-    admin rpm-ostree rebase "$UNSIGNED"
+    rpm-ostree rebase "$UNSIGNED"
 
     echo
     echo "Unsigned image staged successfully."
@@ -94,7 +94,7 @@ rebase_unsigned() {
 
 rebase_signed() {
     echo "Rebasing to signed image..."
-    admin rpm-ostree rebase "$SIGNED"
+    rpm-ostree rebase "$SIGNED"
 
     echo
     echo "Signed image staged successfully."
@@ -113,7 +113,7 @@ install_rpmfusion() {
     FREE_URL="https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-${FEDORA_VERSION}.noarch.rpm"
     NONFREE_URL="https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-${FEDORA_VERSION}.noarch.rpm"
 
-    admin rpm-ostree install "$FREE_URL" "$NONFREE_URL"
+    rpm-ostree install "$FREE_URL" "$NONFREE_URL"
 
     echo
     echo "RPM Fusion repositories staged successfully."
@@ -142,7 +142,7 @@ install_utils() {
     echo "Installing system utilities..."
     echo
 
-    admin rpm-ostree install "${UTILS[@]}"
+    rpm-ostree install "${UTILS[@]}"
 
     echo
     echo "Utilities staged successfully."
@@ -157,7 +157,7 @@ install_desktop() {
     echo "Installing GNOME desktop applications..."
     echo
 
-    admin rpm-ostree install "${DESKTOP[@]}"
+    rpm-ostree install "${DESKTOP[@]}"
 
     echo
     echo "GNOME packages staged successfully."
@@ -170,11 +170,11 @@ install_desktop() {
 
 clean_images() {
     echo "Cleaning rpm-ostree metadata..."
-    admin rpm-ostree cleanup -m
+    rpm-ostree cleanup -m
 
     echo
     echo "Cleaning cached deployments..."
-    admin rpm-ostree cleanup -p
+    rpm-ostree cleanup -p
 
     echo
     echo "Pruning unreferenced OSTree objects..."
