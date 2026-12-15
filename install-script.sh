@@ -6,7 +6,7 @@ set -Eeuo pipefail
 # Universal Blue - base-main Customizer
 # ==========================================
 
-IMAGE="ghcr.io/ublue-os/base-main"
+IMAGE="quay.io/fedora/fedora-bootc"
 TAG="${1:-latest}"
 
 UNSIGNED="ostree-unverified-registry:${IMAGE}:${TAG}"
