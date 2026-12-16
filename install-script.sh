@@ -6,7 +6,7 @@ set -Eeuo pipefail
 # Universal Blue - base-main Customizer
 # ==========================================
 
-IMAGE="ghcr.io/ublue-os/silverblue-main"
+IMAGE="ghcr.io/ublue-os/base-main"
 TAG="${1:-latest}"
 
 UNSIGNED="ostree-unverified-registry:${IMAGE}:${TAG}"
